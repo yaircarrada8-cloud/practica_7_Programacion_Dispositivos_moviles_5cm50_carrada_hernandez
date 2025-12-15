@@ -1,0 +1,6 @@
+package cipn.upiicsa.com.example.practica7login.model
+
+data class User(
+    val username: String,
+    val passwordHash: String
+)
